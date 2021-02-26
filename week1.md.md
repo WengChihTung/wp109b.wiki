@@ -2,7 +2,9 @@
 
 ## [老師網頁](https://programmermedia.org/root/陳鍾誠/?fbclid=IwAR17kbwaEFRwhIkh9pn2iMThyiDhmxnPQogGUK24UXt_3vTY98bhY1o1ZYo)
 
-## 超連結
+##[w3school](https://www.w3schools.com)
+
+## [超連結](https://www.w3schools.com/html/html_basic.asp)
 ```
 <!DOCTYPE html>
 <html>
