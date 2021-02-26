@@ -1,10 +1,10 @@
-# 第一週筆記
+# Week 1
 
-## [老師網頁](https://programmermedia.org/root/陳鍾誠/?fbclid=IwAR17kbwaEFRwhIkh9pn2iMThyiDhmxnPQogGUK24UXt_3vTY98bhY1o1ZYo)
+## [Teacher's webpage](https://programmermedia.org/root/陳鍾誠/?fbclid=IwAR17kbwaEFRwhIkh9pn2iMThyiDhmxnPQogGUK24UXt_3vTY98bhY1o1ZYo)
 
 ## [w3school](https://www.w3schools.com)
 
-## [超連結](https://www.w3schools.com/html/html_basic.asp)
+## [HTML link](https://www.w3schools.com/html/html_basic.asp)
 ```
 <!DOCTYPE html>
 <html>
@@ -58,9 +58,10 @@
 
 ## git
 
-[老師筆記](https://programmermedia.org/root/陳鍾誠/技能/git.md)  
+[Teacher's note](https://programmermedia.org/root/陳鍾誠/技能/git.md)  
 
-專案回推：  
+git push：  
+---
 $ git add -A  
 $ git commit -m "xxxxxxxx"  
 $ git push origin master  
