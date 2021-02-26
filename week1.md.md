@@ -1,6 +1,6 @@
 # Week 1
 
-[Teacher's webpage](https://programmermedia.org/root/陳鍾誠/?fbclid=IwAR17kbwaEFRwhIkh9pn2iMThyiDhmxnPQogGUK24UXt_3vTY98bhY1o1ZYo)
+[Teacher's website](https://programmermedia.org/root/陳鍾誠/?fbclid=IwAR17kbwaEFRwhIkh9pn2iMThyiDhmxnPQogGUK24UXt_3vTY98bhY1o1ZYo)
 ---
 
 [W3school](https://www.w3schools.com)
