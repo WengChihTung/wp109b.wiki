@@ -1,4 +1,5 @@
 # 第一週筆記
+
 ## 超連結
 ```
 <!DOCTYPE html>
@@ -13,6 +14,7 @@
 </body>
 </html>
 ```
+
 ## [Markdown](https://zh.wikipedia.org/wiki/Markdown)
 ```
 # 一级標題
@@ -23,8 +25,7 @@
 
 行末兩個空格  産生斷行。
 
-文本屬性：_斜體_、
-**粗體**、`等寬字型Monospace`。
+文本屬性：  _斜體_  **粗體**  `等寬字型Monospace`。  
 
 水平線：
 
@@ -50,6 +51,7 @@
 
 行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。
 ```
+
 ## git
 ---
 [老師筆記](https://programmermedia.org/root/陳鍾誠/技能/git.md)  
