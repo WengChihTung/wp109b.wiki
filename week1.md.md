@@ -22,7 +22,8 @@
 </html>
 ```
 
-## [Markdown](https://zh.wikipedia.org/wiki/Markdown)
+[Markdown](https://zh.wikipedia.org/wiki/Markdown)
+---
 ```
 # 一级標題
 
