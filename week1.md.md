@@ -1,6 +1,5 @@
 # 第一週筆記
 ## 超連結
-
 ```
 <!DOCTYPE html>
 <html>
@@ -13,6 +12,8 @@
 
 </body>
 </html>
+```
+## [Markdown](https://zh.wikipedia.org/wiki/Markdown)
 ```
 # 一级標題
 
@@ -48,3 +49,12 @@
 > Markdown使用電郵用字元「>」來引用。
 
 行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。
+```
+## git
+---
+[老師筆記](https://programmermedia.org/root/陳鍾誠/技能/git.md)  
+
+專案回推：  
+$ git add -A  
+$ git commit -m "xxxxxxxx"  
+$ git push origin master  
