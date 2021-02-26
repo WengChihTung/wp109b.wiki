@@ -1,5 +1,7 @@
 # 第一週筆記
 
+## [老師網頁](https://programmermedia.org/root/陳鍾誠/?fbclid=IwAR17kbwaEFRwhIkh9pn2iMThyiDhmxnPQogGUK24UXt_3vTY98bhY1o1ZYo)
+
 ## 超連結
 ```
 <!DOCTYPE html>
