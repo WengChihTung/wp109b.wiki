@@ -1,10 +1,13 @@
 # Week 1
 
-## [Teacher's webpage](https://programmermedia.org/root/陳鍾誠/?fbclid=IwAR17kbwaEFRwhIkh9pn2iMThyiDhmxnPQogGUK24UXt_3vTY98bhY1o1ZYo)
+[Teacher's webpage](https://programmermedia.org/root/陳鍾誠/?fbclid=IwAR17kbwaEFRwhIkh9pn2iMThyiDhmxnPQogGUK24UXt_3vTY98bhY1o1ZYo)
+---
 
-## [w3school](https://www.w3schools.com)
+[W3school](https://www.w3schools.com)
+---
 
-## [HTML link](https://www.w3schools.com/html/html_basic.asp)
+[HTML link](https://www.w3schools.com/html/html_basic.asp)
+---
 ```
 <!DOCTYPE html>
 <html>
@@ -56,11 +59,11 @@
 行間<abbr title="Hypertext Markup Language">HTML</abbr>亦受支援。
 ```
 
-## git
-
+git
+---
 [Teacher's note](https://programmermedia.org/root/陳鍾誠/技能/git.md)  
 
-git push：  
+git push  
 ---
 $ git add -A  
 $ git commit -m "xxxxxxxx"  
