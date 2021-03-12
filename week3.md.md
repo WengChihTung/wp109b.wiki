@@ -1,5 +1,5 @@
 ---
-/* This is a single-line comment */  
+/* CSS Syntax */  
 p {  
   color: red;  
 } 
