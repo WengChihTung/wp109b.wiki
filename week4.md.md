@@ -1,3 +1,4 @@
+## Pseudo-class
 A pseudo-class is used to define a special state of an element.
 ```
 syntax:
@@ -22,6 +23,7 @@ a:active {
   color: #0000FF;
 }
 ```
+## Pseudo-elements
 A CSS pseudo-element is used to style specified parts of an element.
 ```
 syntax:
