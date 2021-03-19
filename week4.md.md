@@ -4,11 +4,34 @@ syntax:
 selector:pseudo-class {
   property: value;
 }
+
+example:
+a:link {
+  color: #FF0000;
+}
+
+a:visited {
+  color: #00FF00;
+}
+
+a:hover {
+  color: #FF00FF;
+}
+
+a:active {
+  color: #0000FF;
+}
 ```
 A CSS pseudo-element is used to style specified parts of an element.
 ```
 syntax:
 selector::pseudo-element {
   property: value;
+}
+
+example:
+p::first-line {
+  color: #ff0000;
+  font-variant: small-caps;
 }
 ```
