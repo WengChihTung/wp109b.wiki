@@ -68,4 +68,4 @@ git push
 ---
 $ git add -A  
 $ git commit -m "xxxxxxxx"  
-$ git push origin master  
+$ git push origin main  
