@@ -4,3 +4,4 @@
 * [week4](week4.md)
 * [week5](week5.md)
 * [week9](week9.md)
+* [week10](week10.md)
