@@ -1,4 +1,4 @@
-物件內 this = 這物件
+### class
 
 ```js
 class Circle {
@@ -8,10 +8,13 @@ class Circle {
 }
 ```
 
+物件內 this = 這物件
+
 cnstructor 為建構函數
 
 
-for迴圈
+### for迴圈
+
 ```js
 for (var i=0; i<x.a.length; i++) {
           r[i] = x.a[i]+y.a[i]
