@@ -1,4 +1,4 @@
-### class
+### class類別
 
 ```js
 class Circle {
