@@ -1,4 +1,4 @@
-### class類別
+### class
 
 ```js
 class Circle {
@@ -27,3 +27,25 @@ for (var i=0; i<x.a.length; i++) {
 3. 迭代完成後 i +1
 
 即：當 i = x.a.length 時，停止迭代
+
+
+### method
+
+```js
+class Vector {
+    constructor(array) {
+      this.a = array
+    }
+    add(y) {
+      var r = []
+      var x = this
+      for (var i=0; i<x.a.length; i++) {
+          r[i] = x.a[i]+y.a[i]
+      }
+      return new Vector(r)
+    }
+  }
+```
+add 方法 return 了新的 Vector 物件
+
+r = 新物件的 array = 建構了新物件的 a
