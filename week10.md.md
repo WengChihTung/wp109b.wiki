@@ -1,4 +1,4 @@
-### class
+### constructor
 
 ```js
 class Circle {
@@ -49,3 +49,25 @@ class Vector {
 add 方法 return 了新的 Vector 物件
 
 r = 新物件的 array = 建構了新物件的 a
+
+
+### super
+
+```js
+class Animal {
+  constructor(name) {
+    this.name = name
+  }
+  say() {}
+}
+
+class Dog extends Animal {
+  constructor() {
+    super('狗')
+  }
+  say() { console.log(this.name, '汪汪') }
+}
+```
+子類別中，利用 super 呼叫父類別之建構函數，作為自己的建構函數。
+
+super 之值即為建構函數之引數。
