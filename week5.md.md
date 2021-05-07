@@ -1,16 +1,20 @@
-### document.getElementById("a").innerHTML="b"
-
+```js
+document.getElementById("a").innerHTML="b"
+```
 change a by b
 
-### document.getElementById("a").style.color="c"
-
+```js
+document.getElementById("a").style.color="c"
+```
 color a by c
 
 ---
 
+```
 $ git clone https://gitlab.com/ccc109/wp.git
 
 $ deno run hello.js
+```
 
 ---
 
