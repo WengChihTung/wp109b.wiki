@@ -1,12 +1,12 @@
 ```js
 document.getElementById("a").innerHTML="b"
 ```
-change a by b
+change a (a HTML element) by b
 
 ```js
 document.getElementById("a").style.color="c"
 ```
-color a by c
+color a (a HTML element) by c
 
 ---
 
