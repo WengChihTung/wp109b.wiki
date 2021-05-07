@@ -1,15 +1,27 @@
-document.getElementById("").innerHTML=""
+### document.getElementById("a").innerHTML="b"
 
-document.getElementById("").style.color=""
+change a by b
+
+### document.getElementById("a").style.color="c"
+
+color a by c
+
+---
 
 $ git clone https://gitlab.com/ccc109/wp.git
 
 $ deno run hello.js
 
-[JavaScript](https://programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/syntax.md)
+---
+
+### [JavaScript](https://programmermedia.org/root/陳鍾誠/書籍/JavaScript/基礎/syntax.md)
 
 Use ; in every statement.
 
 Don't use ; but () in conditions.
 
-*python: Don't use ;. Use : in conditions.
+### python
+
+Don't use ;
+
+Use : in conditions.
