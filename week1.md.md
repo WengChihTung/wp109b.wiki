@@ -8,7 +8,7 @@
 
 [HTML link](https://www.w3schools.com/html/html_basic.asp)
 ---
-```
+```html
 <!DOCTYPE html>
 <html>
 <body>
@@ -24,7 +24,7 @@
 
 [Markdown](https://zh.wikipedia.org/wiki/Markdown)
 ---
-```
+```markdown
 # 一级標題
 
 ## 二级標題
