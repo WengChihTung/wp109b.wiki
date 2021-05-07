@@ -1,8 +1,11 @@
----
+```css
 /* CSS Syntax */  
 p {  
   color: red;  
 } 
+```
+
+A CSS selector selects the elements of HTML to style.
 
 ---
 
@@ -79,5 +82,3 @@ p {
   </tr>
 </table>
 </div>
-
----
