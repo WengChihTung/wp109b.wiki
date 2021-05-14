@@ -5,7 +5,7 @@ var element = document.getElementById("div1");
 element.innerHTML += '<p>hello</p>';
 </script>
 ```
-hello 補在 divl 後面
+hello 補在 div1 後面
 
 ### = +
 ```html
