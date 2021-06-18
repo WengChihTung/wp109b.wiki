@@ -28,19 +28,19 @@
  <th>Description</th>
 </tr>
 <tr>
-  <td><a href="/tags/tag_p.asp">&lt;p&gt;</a></td>
+  <td><a href="https://www.w3schools.com/tags/tag_p.asp">&lt;p&gt;</a></td>
   <td>Defines a paragraph</td>
 </tr>
   <tr>
-  <td><a href="/tags/tag_hr.asp">&lt;hr&gt;</a></td>
+  <td><a href="https://www.w3schools.com/tags/tag_hr.asp">&lt;hr&gt;</a></td>
   <td>Defines a thematic change in the content</td>
   </tr>
 <tr>
-  <td><a href="/tags/tag_br.asp">&lt;br&gt;</a></td>
+  <td><a href="https://www.w3schools.com/tags/tag_br.asp">&lt;br&gt;</a></td>
   <td>Inserts a single line break</td>
 </tr>
 <tr>
-  <td><a href="/tags/tag_pre.asp">&lt;pre&gt;</a></td>
+  <td><a href="https://www.w3schools.com/tags/tag_pre.asp">&lt;pre&gt;</a></td>
   <td>Defines pre-formatted text</td>
 </tr>
 </table>
