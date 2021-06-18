@@ -54,43 +54,43 @@
 <th>Description</th>
 </tr>
 <tr>
-<td><a href="/tags/tag_b.asp">&lt;b&gt;</a></td>
+<td><a href="https://www.w3schools.com/tags/tag_b.asp">&lt;b&gt;</a></td>
 <td>Defines bold text</td>
 </tr>
 <tr>
-<td><a href="/tags/tag_em.asp">&lt;em&gt;</a></td>
+<td><a href="https://www.w3schools.com/tags/tag_em.asp">&lt;em&gt;</a></td>
 <td>Defines emphasized text&nbsp;</td>
 </tr>
 <tr>
-<td><a href="/tags/tag_i.asp">&lt;i&gt;</a></td>
+<td><a href="https://www.w3schools.com/tags/tag_i.asp">&lt;i&gt;</a></td>
 <td>Defines a part of text in an alternate voice or mood</td>
 </tr>
 <tr>
-<td><a href="/tags/tag_small.asp">&lt;small&gt;</a></td>
+<td><a href="https://www.w3schools.com/tags/tag_small.asp">&lt;small&gt;</a></td>
 <td>Defines smaller text</td>
 </tr>
 <tr>
-<td><a href="/tags/tag_strong.asp">&lt;strong&gt;</a></td>
+<td><a href="https://www.w3schools.com/tags/tag_strong.asp">&lt;strong&gt;</a></td>
 <td>Defines important text</td>
 </tr>
 <tr>
-<td><a href="/tags/tag_sub.asp">&lt;sub&gt;</a></td>
+<td><a href="https://www.w3schools.com/tags/tag_sub.asp">&lt;sub&gt;</a></td>
 <td>Defines subscripted text</td>
 </tr>
 <tr>
-<td><a href="/tags/tag_sup.asp">&lt;sup&gt;</a></td>
+<td><a href="https://www.w3schools.com/tags/tag_sup.asp">&lt;sup&gt;</a></td>
 <td>Defines superscripted text</td>
 </tr>
 <tr>
-<td><a href="/tags/tag_ins.asp">&lt;ins&gt;</a></td>
+<td><a href="https://www.w3schools.com/tags/tag_ins.asp">&lt;ins&gt;</a></td>
 <td>Defines inserted text</td>
 </tr>
 <tr>
-<td><a href="/tags/tag_del.asp">&lt;del&gt;</a></td>
+<td><a href="https://www.w3schools.com/tags/tag_del.asp">&lt;del&gt;</a></td>
 <td>Defines deleted text</td>
 </tr>
 <tr>
-<td><a href="/tags/tag_mark.asp">&lt;mark&gt;</a></td>
+<td><a href="https://www.w3schools.com/tags/tag_mark.asp">&lt;mark&gt;</a></td>
 <td>Defines marked/highlighted text</td>
 </tr>
 </table>
